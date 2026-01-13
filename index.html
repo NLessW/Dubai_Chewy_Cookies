@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+        <title>두바이 쫀득 쿠키</title>
+        <link rel="stylesheet" href="css/styles.css" />
+    </head>
+    <body>
+        <div class="ui-container">
+            <div class="guide">
+                <h1>🍪 두바이 쫀득 쿠키</h1>
+                <p>버튼을 눌러 모드를 변경하세요!<br />🖐️ 만지기 &nbsp; | &nbsp; 🔪 자르기</p>
+            </div>
+        </div>
+
+        <canvas id="canvas"></canvas>
+
+        <div class="controls">
+            <button id="modeBtn" class="btn" onclick="toggleMode()">🖐️ 만지기</button>
+            <button class="refresh-btn btn" onclick="resetGame()">🔄 초기화</button>
+        </div>
+
+        <script src="src/index.js"></script>
+    </body>
+</html>
